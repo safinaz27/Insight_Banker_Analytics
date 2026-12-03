@@ -16,6 +16,30 @@ An end-to-end data engineering and analytics project built around a **simulated 
 - **Credit-score ML experiments** – a Random Forest and a Gaussian Naive Bayes notebook that classify credit score as Good / Standard / Poor.
 - **Azure screenshots** – the `Azure/` folder documents the warehouse database being hosted on Azure SQL Database.
 
+## Dashboard Preview
+
+Screenshots of the Power BI report in `PowerBi.pbix`, one per page.
+
+**Home** – headline KPIs (customers, total balance, loan amount, transaction amount), customers by loan type, closing-balance and credit-score gauges, and transactions per month.
+
+![Home page](images/dashboard/01-home.png)
+
+**Customer** – accounts by account type, customers by city, and average monthly salary by occupation.
+
+![Customer page](images/dashboard/02-customer.png)
+
+**Transaction** – monthly transaction counts split by currency, transactions by status (Failed / Completed / Pending), and completed transaction amount by month.
+
+![Transaction page](images/dashboard/03-transaction.png)
+
+**Loan & Payment** – loans by type and gender, loan amount, payment amount and interest rate by loan type.
+
+![Loan and Payment page](images/dashboard/04-loan-payment.png)
+
+**Investment** – average interaction rating by channel and by interaction type, investment return by account type, and average investment return by investment type. (This page also contains customer-interaction visuals.)
+
+![Investment page](images/dashboard/05-investment.png)
+
 ## Tech Stack
 
 | Area | Tools |
@@ -81,6 +105,7 @@ Insight_Banker_Analytics/
 │   ├── model2.ipynb              # Gaussian Naive Bayes credit-score classifier
 │   └── train.rar                 # Archive containing train.csv
 ├── Azure/                        # Screenshots of the Azure SQL server/database setup
+├── images/dashboard/             # Power BI dashboard screenshots used in this README
 ├── bank.bacpac                   # SQL Server data-tier export of the warehouse (schema + data)
 ├── PowerBi.pbix                  # Power BI report
 ├── Insight-Banker-Analytics.pptx # Project presentation
@@ -299,4 +324,3 @@ A license has not been specified; contact the authors before reusing the code or
 ## Team
 
 Listed in the project presentation: Safinaz Ahmed, Yara Mohamed, Mohamed Sayed, Abd Elrahman Hussein.
- 
