@@ -22,23 +22,23 @@ Screenshots of the Power BI report in `PowerBi.pbix`, one per page.
 
 **Home** – headline KPIs (customers, total balance, loan amount, transaction amount), customers by loan type, closing-balance and credit-score gauges, and transactions per month.
 
-![Home page](images/dashboard/01-home.png)
+![Home page](images/01-home.png)
 
 **Customer** – accounts by account type, customers by city, and average monthly salary by occupation.
 
-![Customer page](images/dashboard/02-customer.png)
+![Customer page](images/02-customer.png)
 
 **Transaction** – monthly transaction counts split by currency, transactions by status (Failed / Completed / Pending), and completed transaction amount by month.
 
-![Transaction page](images/dashboard/03-transaction.png)
+![Transaction page](images/03-transaction.png)
 
 **Loan & Payment** – loans by type and gender, loan amount, payment amount and interest rate by loan type.
 
-![Loan and Payment page](images/dashboard/04-loan-payment.png)
+![Loan and Payment page](images/04-loan-payment.png)
 
 **Investment** – average interaction rating by channel and by interaction type, investment return by account type, and average investment return by investment type. (This page also contains customer-interaction visuals.)
 
-![Investment page](images/dashboard/05-investment.png)
+![Investment page](images/05-investment.png)
 
 ## Tech Stack
 
